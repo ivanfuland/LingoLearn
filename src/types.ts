@@ -1,3 +1,22 @@
+export type AuthUser = {
+  username: string
+  createdAt: string
+  lastLoginAt?: string
+}
+
+export type StoredUser = AuthUser & {
+  passwordHash: string
+  salt: string
+}
+
+export type AuthContextValue = {
+  user: AuthUser | null
+  loading: boolean
+  login: (username: string, password: string, rememberMe?: boolean) => Promise<void>
+  register: (username: string, password: string, rememberMe?: boolean) => Promise<void>
+  logout: () => void
+}
+
 export type Word = {
   id: string
   text: string

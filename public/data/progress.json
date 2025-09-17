@@ -1,0 +1,37 @@
+{
+  "streakDays": 12,
+  "learnedWords": 245,
+  "masteredWords": 168,
+  "badges": [
+    {
+      "id": "b1",
+      "title": "晨读达人",
+      "description": "连续7天早晨完成学习任务",
+      "icon": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518"
+    },
+    {
+      "id": "b2",
+      "title": "词汇专家",
+      "description": "掌握超过150个高频词汇",
+      "icon": "https://images.unsplash.com/photo-1503602642458-232111445657"
+    },
+    {
+      "id": "b3",
+      "title": "听力突破",
+      "description": "听力测验达到 95% 正确率",
+      "icon": "https://images.unsplash.com/photo-1529158062015-cad636e69505"
+    }
+  ],
+  "dailyStats": [
+    { "date": "2024-04-01", "words": 12, "minutes": 25 },
+    { "date": "2024-04-02", "words": 18, "minutes": 32 },
+    { "date": "2024-04-03", "words": 20, "minutes": 30 },
+    { "date": "2024-04-04", "words": 16, "minutes": 28 },
+    { "date": "2024-04-05", "words": 24, "minutes": 40 },
+    { "date": "2024-04-06", "words": 15, "minutes": 22 },
+    { "date": "2024-04-07", "words": 21, "minutes": 36 },
+    { "date": "2024-04-08", "words": 19, "minutes": 34 },
+    { "date": "2024-04-09", "words": 22, "minutes": 38 },
+    { "date": "2024-04-10", "words": 17, "minutes": 29 }
+  ]
+}

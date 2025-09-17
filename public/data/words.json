@@ -1,0 +1,62 @@
+[
+  {
+    "id": "w1",
+    "text": "serendipity",
+    "phonetic": "ˌserənˈdɪpɪti",
+    "translation": "意外的好运",
+    "example": "Discovering the quaint cafe was pure serendipity.",
+    "exampleTranslation": "偶然发现这家别致的咖啡馆真是意外之喜。",
+    "audioUrl": "https://dict.youdao.com/dictvoice?type=2&audio=serendipity",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+    "level": "advanced",
+    "tags": ["情绪", "生活"]
+  },
+  {
+    "id": "w2",
+    "text": "immerse",
+    "phonetic": "ɪˈmɜːrs",
+    "translation": "沉浸",
+    "example": "Immerse yourself in English podcasts every morning.",
+    "exampleTranslation": "每天早晨让自己沉浸在英语播客中。",
+    "audioUrl": "https://dict.youdao.com/dictvoice?type=2&audio=immerse",
+    "image": "https://images.unsplash.com/photo-1454165205744-3b78555e5572",
+    "level": "intermediate",
+    "tags": ["学习", "行动"]
+  },
+  {
+    "id": "w3",
+    "text": "concise",
+    "phonetic": "kənˈsaɪs",
+    "translation": "简洁的",
+    "example": "Keep your presentation concise and impactful.",
+    "exampleTranslation": "让你的演讲简洁而有力。",
+    "audioUrl": "https://dict.youdao.com/dictvoice?type=2&audio=concise",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+    "level": "beginner",
+    "tags": ["写作", "习惯"]
+  },
+  {
+    "id": "w4",
+    "text": "resilient",
+    "phonetic": "rɪˈzɪliənt",
+    "translation": "有韧性的",
+    "example": "She remained resilient during the challenging course.",
+    "exampleTranslation": "她在艰难的课程中保持坚韧。",
+    "audioUrl": "https://dict.youdao.com/dictvoice?type=2&audio=resilient",
+    "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1",
+    "level": "intermediate",
+    "tags": ["性格", "励志"]
+  },
+  {
+    "id": "w5",
+    "text": "articulate",
+    "phonetic": "ɑːrˈtɪkjʊlət",
+    "translation": "清晰表达",
+    "example": "He can articulate complex ideas effortlessly.",
+    "exampleTranslation": "他能轻松清晰地表达复杂观点。",
+    "audioUrl": "https://dict.youdao.com/dictvoice?type=2&audio=articulate",
+    "image": "https://images.unsplash.com/photo-1525182008055-f88b95ff7980",
+    "level": "advanced",
+    "tags": ["表达", "演讲"]
+  }
+]

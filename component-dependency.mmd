@@ -1,0 +1,28 @@
+graph TD
+  App_tsx["App (/App.tsx)"]
+  components_AudioButton_tsx["AudioButton (/components/AudioButton.tsx)"]
+  components_ProgressChart_tsx["ProgressChart (/components/ProgressChart.tsx)"]
+  components_SortableChip_tsx["SortableChip (/components/SortableChip.tsx)"]
+  components_VirtualizedStatList_tsx["VirtualizedStatList (/components/VirtualizedStatList.tsx)"]
+  components_WordCard_tsx["WordCard (/components/WordCard.tsx)"]
+  components_questions_AudioQuestion_tsx["AudioQuestion (/components/questions/AudioQuestion.tsx)"]
+  components_questions_ChoiceQuestion_tsx["ChoiceQuestion (/components/questions/ChoiceQuestion.tsx)"]
+  components_questions_FillQuestion_tsx["FillQuestion (/components/questions/FillQuestion.tsx)"]
+  components_questions_OrderQuestion_tsx["OrderQuestion (/components/questions/OrderQuestion.tsx)"]
+  main_tsx["main (/main.tsx)"]
+  pages_ProgressPage_tsx["ProgressPage (/pages/ProgressPage.tsx)"]
+  pages_QuizPage_tsx["QuizPage (/pages/QuizPage.tsx)"]
+  pages_WordLearningPage_tsx["WordLearningPage (/pages/WordLearningPage.tsx)"]
+  App_tsx --> pages_ProgressPage_tsx
+  App_tsx --> pages_QuizPage_tsx
+  App_tsx --> pages_WordLearningPage_tsx
+  components_WordCard_tsx --> components_AudioButton_tsx
+  components_questions_OrderQuestion_tsx --> components_SortableChip_tsx
+  main_tsx --> App_tsx
+  pages_ProgressPage_tsx --> components_ProgressChart_tsx
+  pages_ProgressPage_tsx --> components_VirtualizedStatList_tsx
+  pages_QuizPage_tsx --> components_questions_AudioQuestion_tsx
+  pages_QuizPage_tsx --> components_questions_ChoiceQuestion_tsx
+  pages_QuizPage_tsx --> components_questions_FillQuestion_tsx
+  pages_QuizPage_tsx --> components_questions_OrderQuestion_tsx
+  pages_WordLearningPage_tsx --> components_WordCard_tsx

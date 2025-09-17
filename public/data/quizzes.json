@@ -1,0 +1,32 @@
+[
+  {
+    "id": "q1",
+    "type": "choice",
+    "question": "Which word means 'unexpected good fortune'?",
+    "options": ["serendipity", "resilience", "clarity", "immersion"],
+    "answer": 0,
+    "explanation": "Serendipity 指的是意外的好运。"
+  },
+  {
+    "id": "q2",
+    "type": "fill",
+    "question": "____ yourself in English content daily.",
+    "answer": "Immerse",
+    "hint": "动词以 i 开头，表示沉浸"
+  },
+  {
+    "id": "q3",
+    "type": "audio",
+    "question": "听音频，选择对应的单词。",
+    "audioUrl": "https://dict.youdao.com/dictvoice?type=2&audio=articulate",
+    "options": ["articulate", "concise", "narrate", "compose"],
+    "answer": 0
+  },
+  {
+    "id": "q4",
+    "type": "order",
+    "question": "拖拽排序组成正确句子：'I feel resilient today'",
+    "segments": ["I", "feel", "resilient", "today"],
+    "answer": ["I", "feel", "resilient", "today"]
+  }
+]
